@@ -1,0 +1,28 @@
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.csproj.AssemblyReference.cache
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\_2BUJANG_Project__UAS_OOP.FormMenu.resources
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\_2BUJANG_Project__UAS_OOP.Properties.Resources.resources
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.csproj.GenerateResource.cache
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\_2BUJANG_Project__UAS_OOP.FormGame.resources
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\Interop.WMPLib.dll
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.csproj.ResolveComReference.cache
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\bin\Debug\2BUJANG_Project  UAS OOP.exe.config
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\bin\Debug\2BUJANG_Project  UAS OOP.exe
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\bin\Debug\2BUJANG_Project  UAS OOP.pdb
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.exe
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.pdb
+C:\Users\ASUS\Documents\00P 2025-2026\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.exe.config
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\bin\Debug\2BUJANG_Project  UAS OOP.exe.config
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\bin\Debug\2BUJANG_Project  UAS OOP.exe
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\bin\Debug\2BUJANG_Project  UAS OOP.pdb
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.csproj.AssemblyReference.cache
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.exe.config
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\Interop.WMPLib.dll
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.csproj.ResolveComReference.cache
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\_2BUJANG_Project__UAS_OOP.FormGame.resources
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\_2BUJANG_Project__UAS_OOP.FormMenu.resources
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\_2BUJANG_Project__UAS_OOP.Properties.Resources.resources
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.csproj.GenerateResource.cache
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.exe
+C:\Users\ASUS\Videos\2BUJANG_Project  UAS OOP\2BUJANG_Project  UAS OOP\obj\Debug\2BUJANG_Project  UAS OOP.pdb
